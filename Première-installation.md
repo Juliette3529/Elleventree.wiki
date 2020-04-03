@@ -6,6 +6,8 @@ dans cmd : node -v
 
 3- en cmd : npm install
 
-4 - dans dossier web en cmd http-server -cors
+4- en cmd : npm install http-server -g
 
-5 - dans navigateur : http://127.0.0.1:8080/web/
+5 - dans dossier web en cmd http-server -cors
+
+6 - dans navigateur : http://127.0.0.1:8080/web/
