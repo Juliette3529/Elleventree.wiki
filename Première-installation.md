@@ -10,4 +10,6 @@ dans cmd : node -v
 
 3- en cmd : npm install http-server -g
 
+4- en cmd dans /Elleventree : http-server -cors
+
 6 - dans navigateur : http://127.0.0.1:8080/web/
