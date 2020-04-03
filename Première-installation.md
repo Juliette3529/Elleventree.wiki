@@ -4,8 +4,6 @@ dans cmd : node -v
 
 2 - aller dans EllevenTree 
 
-4 - dans dossier web en cmd http-server -cors
-
 5- en cmd : npm install
 
 3- en cmd : npm install http-server -g
