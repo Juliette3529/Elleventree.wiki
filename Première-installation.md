@@ -4,10 +4,10 @@ dans cmd : node -v
 
 2 - aller dans EllevenTree 
 
-3- en cmd : npm install
+3- en cmd : npm install http-server -g
 
-4- en cmd : npm install http-server -g
+4 - dans dossier web en cmd http-server -cors
 
-5 - dans dossier web en cmd http-server -cors
+5- en cmd : npm install
 
 6 - dans navigateur : http://127.0.0.1:8080/web/
