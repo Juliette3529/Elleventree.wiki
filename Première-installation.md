@@ -1,13 +1,17 @@
-1 - verifier node installer :
-dans cmd : node -v
-(v12.14.1)
+1 - verifier que node est installé. dans cmd tapez:
+    ```node -v```
+    la version doit être supérieur ou égal a (v12.14.1)
 
-2 - aller dans EllevenTree 
+2- aller dans EllevenTree sur github et cliquez sur "clone or download", copier ensuite le lien.
 
-5- en cmd : npm install
+3- dans un dossier que vous aurez crée, ouvrez gitbash here et tapez ``git clone 'le lien que vous aurez copier'``
 
-3- en cmd : npm install http-server -g
+4- taper ensuite le commande ``cd Ellenventree/web/``
 
-4- en cmd dans /Elleventree : http-server -cors
+5- puis la commande ``npm install``
 
-6 - dans navigateur : http://127.0.0.1:8080/web/
+6- puis ``npm install http-server -g``
+
+7- tapez ensuite ``cd ../``
+
+7- et pour finir ``` http-server -cors``` pour lancer le serveur local. cela va vous ouvrir une page et vous aurez juste a cliquer sur web ou bien copier ``http://127.0.0.1:8080/web/`` dans votre navigateur.
