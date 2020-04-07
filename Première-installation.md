@@ -1,12 +1,12 @@
-1 - verifier que node est installé. dans cmd tapez:
+1 - verifiez que node est installé. dans cmd tapez:
     ```node -v```
     la version doit être supérieur ou égal a (v12.14.1)
 
-2- aller dans EllevenTree sur github et cliquez sur "clone or download", copier ensuite le lien.
+2- allez dans EllevenTree sur github et cliquez sur "clone or download", copiez ensuite le lien.
 
 3- dans un dossier que vous aurez crée, ouvrez gitbash here et tapez ``git clone 'le lien que vous aurez copier'``
 
-4- taper ensuite le commande ``cd Ellenventree/web/``
+4- tapez ensuite la commande ``cd Ellenventree/web/``
 
 5- puis la commande ``npm install``
 
